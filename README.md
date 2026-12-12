@@ -10,9 +10,7 @@
 
 **Ciallo～(∠・ω< )⌒★** <img src="img/chieri.png" alt="《巧克甜恋》的雪村千绘莉" width="25%" align="right" hspace="16">
 
-这里是 **Towano**，也可以叫我 **TideW**。
-
-纯 **Vibe Coding** 选手，菜菜🥺。
+wsfw
 
 <br clear="both"/>
 
